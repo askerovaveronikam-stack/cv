@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Sign Up</title>
+</head>
+<body>
+
+<h2>Student Sign Up</h2>
+
+<form action="http://localhost:8080/students/sign-up" method="POST">
+
+    <label>Full Name:</label><br>
+    <label>
+        <input type="text" name="fullName">
+    </label><br><br>
+
+    <label>Email:</label><br>
+    <label>
+        <input type="email" name="email">
+    </label><br><br>
+
+    <label>Password:</label><br>
+    <label>
+        <input type="password" name="password">
+    </label><br><br>
+
+    <label>Age:</label><br>
+    <label>
+        <input type="number" name="age">
+    </label><br><br>
+
+    <label>Date of Birth:</label><br>
+    <label>
+        <input type="date" name="dob">
+    </label><br><br>
+
+    <label>Gender:</label><br>
+    <label>
+        <input type="radio" name="gender" value="male">
+    </label> Male
+    <label>
+        <input type="radio" name="gender" value="female">
+    </label> Female
+    <label>
+        <input type="radio" name="gender" value="other">
+    </label> Other
+    <br><br>
+
+    <label>Interests:</label><br>
+    <label>
+        <input type="checkbox" name="interests" value="sports">
+    </label> Sports
+    <label>
+        <input type="checkbox" name="interests" value="music">
+    </label> Music
+    <br><br>
+
+    <label>Country:</label><br>
+    <label>
+        <select name="country">
+            <option value="canada">Canada</option>
+            <option value="usa">USA</option>
+            <option value="germany">Germany</option>
+        </select>
+    </label>
+    <br><br>
+
+    <label>Bio:</label><br>
+    <label>
+        <textarea name="bio"></textarea>
+    </label>
+    <br><br>
+
+    <label>User ID:</label><br>
+    <label>
+        <input type="number" name="userId">
+    </label>
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>
